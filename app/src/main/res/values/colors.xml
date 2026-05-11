@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#6200EE</color>
+    <color name="purple_shield">#3F51B5</color>
+    <color name="blue_button">#0047FF</color>
+    <color name="magenta_button">#B700C3</color>
+    <color name="gray_text">#474747</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="emergency_red">#C62828</color>
+    <color name="warning_yellow">#FFB300</color>
+    <color name="psych_purple">#6A1B9A</color>
+    <color name="light_gray_button">#D9D9D9</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="settings_gray">#757575</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#0047FF</color>
+    <color name="gradient_end">#B700C3</color>
+
+    <color name="bg_gradient_start">#FDEEF4</color> <!-- Light pink/purple for bg -->
+</resources>
